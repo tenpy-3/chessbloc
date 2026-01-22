@@ -1,0 +1,19 @@
+
+:root {
+/* CSS HSL */
+--shadow-grey: hsla(229, 12%, 17%, 1);
+--steel-blue: hsla(208, 37%, 48%, 1);
+--grey: hsla(223, 3%, 52%, 1);
+--lilac-ash: hsla(287, 9%, 60%, 1);
+--powder-blue: hsla(219, 32%, 78%, 1);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+/* Global Styles*/
+html {
+    scroll-behavior: smooth;
+}
