@@ -4,11 +4,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <head>
     <title>Chessbloc</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="/node_modules/@chrisoakman/chessboardjs/dist/chessboard-1.0.0.css" />
 </head>
 <body>
-    <nav>
-        <a href="#">Link</a>
-    </nav>
+    <div id="myBoard" style="width: 400px"></div>
+<script src="/node_modules/@chrisoakman/chessboardjs/dist/chessboard-1.0.0.js"></script>
+<script src="/node_modules/jquery/dist/jquery.js"></script>
+<script>
+    var config = {
+        position: 'start',
+        showErrors: 'alert'
+
+    }
+    var Board = Chessboard('myBoard', config)
+</script>
 </body>
 </html>
